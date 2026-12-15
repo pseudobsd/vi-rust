@@ -1,0 +1,7 @@
+command=vi
+implementation=vi-rust
+version=0.0.7
+upstream=https://github.com/azaleacolburn/orinfar
+license=MIT
+coverage=not measured
+gaps=not measured

@@ -1,0 +1,9 @@
+/target
+*.c
+.direnv
+*.txt
+result
+
+# PS5 build output (psshd package kit)
+/build/
+.DS_Store

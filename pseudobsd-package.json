@@ -1,0 +1,9 @@
+{
+  "name": "vi-rust",
+  "version": "0.0.7",
+  "comment": "A vi-style editor (vi-rust, an orinfar fork)",
+  "desc": "vi-rust is a vi-style terminal editor written in Rust (a fork of orinfar) for PseudoBSD and FreeBSD. The binary is named vi-rust; the `vi` command is an alias installed by the package.",
+  "maintainer": "maintainers@pseudobsd.invalid",
+  "www": "https://github.com/pseudobsd/vi-rust.git",
+  "licenses": ["MIT"]
+}
